@@ -1,26 +1,101 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --brand-dark: #0F4A29;
+    --brand-forest: #135D38;
+    --brand-medium: #1B7A4B;
+    --brand-sprout: #5DAE2C;
+    --brand-lime: #74C043;
+    --brand-light: #EBF7EC;
+    --brand-bg: #F4F8F4;
+    
+    --escrow-locked: #D97706;
+    --escrow-locked-bg: #FEF3C7;
+    --escrow-released: #16A34A;
+    --escrow-released-bg: #DCFCE7;
+    --escrow-transit: #2563EB;
+    --escrow-transit-bg: #EFF6FF;
+
+    --radius: 0.625rem;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #F8FAF8;
+  color: #0F2417;
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C4D7C4;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9BB89B;
+}
+
+/* Pulse animation for live Mandi ticker */
+@keyframes subtle-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+.animate-subtle-pulse {
+  animation: subtle-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Glassmorphism helpers */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(220, 235, 220, 0.8);
+}
+
+.glass-panel-dark {
+  background: rgba(15, 74, 41, 0.95);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(93, 174, 44, 0.3);
+}
+
+/* Badge styles */
+.badge-grade-a {
+  background: #ECFDF5;
+  color: #065F46;
+  border: 1px solid #A7F3D0;
+}
+
+.badge-grade-b {
+  background: #FEF3C7;
+  color: #92400E;
+  border: 1px solid #FDE68A;
+}
+
+.badge-escrow-locked {
+  background: #FFFBEB;
+  color: #B45309;
+  border: 1px solid #FCD34D;
+}
+
+.badge-escrow-released {
+  background: #F0FDF4;
+  color: #15803D;
+  border: 1px solid #86EFAC;
+}
+
+.badge-transit {
+  background: #EFF6FF;
+  color: #1D4ED8;
+  border: 1px solid #93C5FD;
 }
