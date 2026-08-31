@@ -70,7 +70,7 @@ export const MOCK_PROFILES: Record<string, Profile> = {
   buyer_delhi: {
     id: 'buyer-delhi-001',
     email: 'procurement@swadfoods.com',
-    full_name: 'Amit Agarwal',
+    full_name: 'Vrishan Nair',
     organization_name: 'Swad Mega Retailers & Food Chain',
     role: 'bulk_buyer',
     phone: '+91 98111 22334',
@@ -89,7 +89,7 @@ export const MOCK_PROFILES: Record<string, Profile> = {
   buyer_bangalore: {
     id: 'buyer-bangalore-002',
     email: 'supply@greenplatecaterers.in',
-    full_name: 'Vikram Menon',
+    full_name: 'MIthasha P Sishaj',
     organization_name: 'GreenPlate Institutional Catering Ltd.',
     role: 'bulk_buyer',
     phone: '+91 99001 77889',
